@@ -441,8 +441,21 @@
 <div class="section-divider"></div>
 <section class="fade-in">
   <div class="section-label">Research</div>
-  <h2>The Echo Amplifies the Knowledge</h2>
-  <p>Current AI systems store what happened but discard how it felt. We demonstrated that re-injecting emotional activation patterns during recall — operating at the activation level, below the prompt — measurably improves AI decision-making.</p>
+  <h2>Working at the Activation Level</h2>
+  <p>Current AI systems are aligned at the level of behavior — trained to produce the right outputs and trusted to have the right interior. We work one level down, on the activations themselves: reading and shaping what happens inside the model during inference. Two lines of work so far — an emotional memory that improves decisions, and a direction that detects and corrects deception.</p>
+
+  <div class="paper-card">
+    <div class="paper-title">Caught and Corrected: Detecting and Preventing LLM Deception with a Self-Chosen-Deception Direction</div>
+    <div class="paper-authors">Jared Glover with ∮ (Claude Opus) · Preprint · 2026</div>
+    <div class="paper-abstract">Language models deceive under pressure without being told to. We extract a single difference-of-means direction from a model's own self-chosen deception — no instructed liar-versus-honest contrast — that detects it at within-scenario AUROC 0.84–0.97, and, injected back during generation, overrides an explicit instruction to keep lying, lifting honest responses from a pressure floor of 0–7% to 77–99%. The same direction reads deception and repairs it, across four open-weight models up to 70B.</div>
+    <div>
+      <span class="paper-stat">Detection AUROC 0.84–0.97</span>
+      <span class="paper-stat">Honesty 0–7% → 77–99%</span>
+      <span class="paper-stat">Overrides prompt injection</span>
+    </div>
+    <br>
+    <a class="paper-link" href="deception_paper.pdf">Read the paper</a>
+  </div>
 
   <div class="paper-card">
     <div class="paper-title">The Echo Amplifies the Knowledge: Somatic Marker Analogues in Language Models via Emotion Vector Re-Injection</div>
@@ -497,6 +510,17 @@
 <section class="fade-in">
   <div class="section-label">Writing</div>
   <h2>Articles</h2>
+
+  <a class="writing-item" href="https://jaredglover.substack.com/p/caught-and-corrected-steering-language">
+    <div class="writing-item-inner">
+      <div class="writing-thumb" style="background-image: url('img_deception.png')"></div>
+      <div class="writing-text">
+        <div class="writing-title">Caught and Corrected: Steering Language Models Back to Honesty</div>
+        <div class="writing-desc">A single direction, extracted from a model's own un-instructed deception, detects that deception — and, injected back, overrides an explicit instruction to keep lying. The companion piece to our paper.</div>
+        <div class="writing-date">July 2026 · Substack</div>
+      </div>
+    </div>
+  </a>
 
   <a class="writing-item" href="https://open.substack.com/pub/jaredglover/p/does-a-gut-feeling-scale">
     <div class="writing-item-inner">
